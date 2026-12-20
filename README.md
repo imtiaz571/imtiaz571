@@ -39,3 +39,8 @@ C++ · Python · Java
 ### Tech I use
 
 PHP, TypeScript, HTML/CSS/JS, Python/FastAPI, MongoDB, Godot
+
+
+### Find me
+
+Projects: [SHOMOY](https://shomoy.tech) and [LockIn](https://lockinbd.vercel.app) — building in Bangladesh with the bevelum-it team.
