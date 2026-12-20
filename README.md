@@ -34,4 +34,8 @@ C++ · Python · Java
 - [SHOMOY](https://shomoy.tech)
 - [LockIn](https://lockinbd.vercel.app)
 - Godot chess game (player vs AI)
+
   
+### Tech I use
+
+PHP, TypeScript, HTML/CSS/JS, Python/FastAPI, MongoDB, Godot
