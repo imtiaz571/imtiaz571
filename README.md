@@ -27,3 +27,11 @@ C++ · Python · Java
 ### 📫 Connect
 <a href="mailto:imtiazabu001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/md-abu-imtiaz-b53924441/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+
+### Currently building
+
+- [SHOMOY](https://shomoy.tech)
+- [LockIn](https://lockinbd.vercel.app)
+- Godot chess game (player vs AI)
+  
