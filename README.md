@@ -38,7 +38,7 @@ C++ · Python · Java
   
 ### Tech I use
 
-PHP, TypeScript, HTML/CSS/JS, Python/FastAPI, MongoDB, Godot
+CPP,TypeScript, HTML/CSS/JS, Python/FastAPI, MongoDB, Godot
 
 
 
